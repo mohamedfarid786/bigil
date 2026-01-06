@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .logo {
+      font-size: 64px;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .logo span:nth-child(1) { color: #4285F4; }
+    .logo span:nth-child(2) { color: #EA4335; }
+    .logo span:nth-child(3) { color: #FBBC05; }
+    .logo span:nth-child(4) { color: #4285F4; }
+    .logo span:nth-child(5) { color: #34A853; }
+    .logo span:nth-child(6) { color: #EA4335; }
+
+    .search-box {
+      width: 90%;
+      max-width: 500px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 14px 20px;
+      font-size: 16px;
+      border-radius: 25px;
+      border: 1px solid #dcdcdc;
+      outline: none;
+    }
+
+    input[type="text"]:focus {
+      box-shadow: 0 1px 6px rgba(32,33,36,.28);
+      border-color: rgba(223,225,229,0);
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 14px;
+      border: 1px solid #f2f2f2;
+      background: #f8f9fa;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    button:hover {
+      border: 1px solid #c6c6c6;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Google-style logo -->
+  <div class="logo">
+    <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+  </div>
+
+  <!-- Search form -->
+  <form
+    class="search-box"
+    action="https://getform.io/f/bpjxzkqb"
+    method="POST"
+  >
+    <input
+      type="text"
+      name="search_text"
+      placeholder="Search..."
+      required
+    >
+
+    <div style="text-align:center;">
+      <button type="submit">Google Search</button>
+    </div>
+  </form>
+
+</body>
+</html>
